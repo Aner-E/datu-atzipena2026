@@ -24,7 +24,7 @@ import com.mongodb.client.model.Updates;
 public class Menua {
     private static final String URI = "mongodb://localhost:27017/";
     private static final String DATU_BASEA = "Gabonak";
-    private static final String BILDUMA = "eskatzaileak";
+    private static final String BILDUMA = "Eskatzaileak";
 
     public static void main(String[] args) {
         CodecProvider pojoCodecHornitzailea = PojoCodecProvider.builder()
